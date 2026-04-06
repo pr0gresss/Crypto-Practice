@@ -1,0 +1,35 @@
+{
+  "name": "crypto-practice",
+  "version": "1.0.0",
+  "description": "This repository contains all practical assignments completed during the **Cryptography and Blockchain** course.",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deployGreeter": "hardhat run scripts/deployGreeter.ts --network cronosTestnet",
+		"deployCounter": "hardhat run scripts/deployCounter.ts --network cronosTestnet"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pr0gresss/Crypto-Practice.git"
+  },
+  "keywords": [],
+  "author": "Dzmitry Tsublianok",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pr0gresss/Crypto-Practice/issues"
+  },
+  "homepage": "https://github.com/pr0gresss/Crypto-Practice#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.1",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.3",
+    "@types/node": "^22.19.17",
+    "dotenv": "^17.4.1",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.3.0",
+    "typescript": "~5.8.0",
+    "viem": "^2.47.10"
+  },
+  "type": "module"
+}
