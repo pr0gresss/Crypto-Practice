@@ -1,13 +1,12 @@
-# Cryptography and Blockchain Course – Practical Assignments
+# Cryptography assignment 5 - ERC20
 
-This repository contains all practical assignments completed during the **Cryptography and Blockchain** course.
-
-## Navigating Through Practical Tasks
-
-Each practical assignment is stored in a separate pull request branch.
-
-To switch to a specific assignment, use:
-
+### **Env example:**
 ```bash
-git checkout pr/{number}
+CRONOS_RPC_URL=
+CRONOS_PRIVATE_KEY=
+```
+
+### **Transaction link:**
+```
+https://explorer.cronos.org/testnet/tx/0x486931721263c01e4d8634550734b7ce94866c2f6cc39f41e603b74c055fcad3
 ```
