@@ -1,0 +1,31 @@
+{
+	"name": "crypto-practice",
+	"version": "1.0.0",
+	"description": "This repository contains all practical assignments completed during the **Cryptography and Blockchain** course.",
+	"main": "index.js",
+	"scripts": {
+		"compile": "hardhat compile",
+		"deploy": "hardhat run scripts/deploy.js --network cronosTestnet",
+		"upgrade": "hardhat run scripts/upgrade.js --network cronosTestnet",
+		"interact": "hardhat run scripts/interact.js --network cronosTestnet",
+		"test": "hardhat test"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/pr0gresss/Crypto-Practice.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/pr0gresss/Crypto-Practice/issues"
+	},
+	"homepage": "https://github.com/pr0gresss/Crypto-Practice#readme",
+	"devDependencies": {
+		"@nomicfoundation/hardhat-toolbox": "^5.0.0",
+		"@openzeppelin/contracts-upgradeable": "^5.6.1",
+		"@openzeppelin/hardhat-upgrades": "^3.9.1",
+		"dotenv": "^16.4.5",
+		"hardhat": "2.28.6"
+	}
+}
