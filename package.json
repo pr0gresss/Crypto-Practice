@@ -1,0 +1,27 @@
+{
+  "name": "crypto-practice-multisig",
+  "version": "1.0.0",
+  "description": "Multi-signature wallet smart contract project built with Hardhat, featuring secure multi-owner transaction approval workflows",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/pr0gresss/Crypto-Practice.git"
+	},
+	"keywords": [],
+	"author": "Dzmitry Tsublianok",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/pr0gresss/Crypto-Practice/issues"
+	},
+	"homepage": "https://github.com/pr0gresss/Crypto-Practice#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
