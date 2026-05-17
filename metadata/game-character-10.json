@@ -1,0 +1,11 @@
+{
+  "name": "Obsidian Knight",
+  "description": "Game character #10 from the collection.",
+  "image": "ipfs://game-characters/images/10.png",
+  "attributes": [
+    { "trait_type": "Color", "value": "Black" },
+    { "trait_type": "Speed", "value": "100" },
+    { "trait_type": "Strength", "value": "10" },
+    { "trait_type": "Rarity", "value": "Legendary" }
+  ]
+}

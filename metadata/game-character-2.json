@@ -1,0 +1,11 @@
+{
+  "name": "Aqua Mage",
+  "description": "Game character #2 from the collection.",
+  "image": "ipfs://game-characters/images/2.png",
+  "attributes": [
+    { "trait_type": "Color", "value": "Blue" },
+    { "trait_type": "Speed", "value": "20" },
+    { "trait_type": "Strength", "value": "90" },
+    { "trait_type": "Rarity", "value": "Common" }
+  ]
+}

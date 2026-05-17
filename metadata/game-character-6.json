@@ -1,0 +1,11 @@
+{
+  "name": "Void Sorcerer",
+  "description": "Game character #6 from the collection.",
+  "image": "ipfs://game-characters/images/6.png",
+  "attributes": [
+    { "trait_type": "Color", "value": "Purple" },
+    { "trait_type": "Speed", "value": "60" },
+    { "trait_type": "Strength", "value": "50" },
+    { "trait_type": "Rarity", "value": "Rare" }
+  ]
+}

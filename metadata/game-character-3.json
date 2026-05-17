@@ -1,0 +1,11 @@
+{
+  "name": "Verdant Guardian",
+  "description": "Game character #3 from the collection.",
+  "image": "ipfs://game-characters/images/3.png",
+  "attributes": [
+    { "trait_type": "Color", "value": "Green" },
+    { "trait_type": "Speed", "value": "30" },
+    { "trait_type": "Strength", "value": "80" },
+    { "trait_type": "Rarity", "value": "Uncommon" }
+  ]
+}

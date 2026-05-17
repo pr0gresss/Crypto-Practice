@@ -1,0 +1,11 @@
+{
+  "name": "Soulbound Student Visit Card #1",
+  "description": "Soulbound Student Visit Card for Dzmitry Tsublianok",
+  "image": "ipfs://student-visit-cards/images/1.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Dzmitry Tsublianok" },
+    { "trait_type": "Student ID", "value": "23HR-JS" },
+    { "trait_type": "Course", "value": "23HR" },
+    { "trait_type": "Year", "value": "2026" }
+  ]
+}

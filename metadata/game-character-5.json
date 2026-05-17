@@ -1,0 +1,11 @@
+{
+  "name": "Silver Shadow",
+  "description": "Game character #5 from the collection.",
+  "image": "ipfs://game-characters/images/5.png",
+  "attributes": [
+    { "trait_type": "Color", "value": "Silver" },
+    { "trait_type": "Speed", "value": "50" },
+    { "trait_type": "Strength", "value": "60" },
+    { "trait_type": "Rarity", "value": "Rare" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Ember Rogue",
+  "description": "Game character #7 from the collection.",
+  "image": "ipfs://game-characters/images/7.png",
+  "attributes": [
+    { "trait_type": "Color", "value": "Orange" },
+    { "trait_type": "Speed", "value": "70" },
+    { "trait_type": "Strength", "value": "40" },
+    { "trait_type": "Rarity", "value": "Epic" }
+  ]
+}
